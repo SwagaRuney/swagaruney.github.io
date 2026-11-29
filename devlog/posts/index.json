@@ -1,10 +1,18 @@
 [
   {
-    "slug": "sample-lua-script",
+    "slug": "friday-night-funkin-modding",
+    "title": "Tips on Friday Night Funkin' Modding - How to create stages, and charting songs!",
+    "date": "2026-11-28",
+    "tag": "fun",
+    "summary": "How to create stages, and charting songs in Friday Night Funkin'!",
+    "file": "friday-night-funkin-modding.md"
+  },
+  {
+    "slug": "Introduction",
     "title": "What is this?",
     "date": "2026-10-29",
     "tag": "misc",
     "summary": "Summary of this website!",
-    "file": "sample-lua-script.md"
+    "file": "Introduction.md"
   }
 ]

@@ -33,3 +33,4 @@ Works fine for 10-15 posts and well beyond.
 TESTING LOCALLY
 Browsers block loading the posts when you double-click devlog.html.
 Run "python -m http.server" in the folder and open http://localhost:8000/index.html
+I Personally don't use this because it doesn't seem to work on my side
