@@ -20,6 +20,8 @@ You do not need to follow this guideline perfectly. It can be better to miss one
 
 *Example of Jacks*
 
+To end this off, i'd like to say that every engine has a unique charting system, so its up to you to decide what you like most on that aspect, I personally use Codename Engine, but I've used psych engine in the past before I moved.
+
 # 2. Stages
 
 Stages are a relatively straightforward part of modding. The following images show a few things to keep in mind.
