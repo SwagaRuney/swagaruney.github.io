@@ -16,7 +16,7 @@ I created this charting reference because it produces strong results. With enoug
 
 You do not need to follow this guideline perfectly. It can be better to miss one note than to add unnecessary or difficult patterns like [jacks or jackhammers](https://ffr.fandom.com/wiki/Jacks).
 
-![Jacks](https://static.wikia.nocookie.net/ffr/images/8/84/Jacks.gif/revision/latest?cb=20130711200301)
+![Jacks](../images/Tutorials/Charting/Animation.gif)
 
 *Example of Jacks*
 
