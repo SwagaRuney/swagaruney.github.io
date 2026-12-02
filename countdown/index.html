@@ -1,0 +1,69 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="TIMER FOR AGW: PLAYABLE">
+<meta property="og:description" content="Countdown timer for AGW: PLAYABLE (Swag's Surge)">
+<meta property="og:image" content="../images/Animation.gif">
+<meta property="og:type" content="website">
+<style>
+@font-face {
+  font-family: "Comic Kids";
+  src: url("../tadc.ttf") format("truetype");
+}
+p {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  font-size: 60px;
+  font-family: "Comic Kids", sans-serif;
+  margin: 0;
+  color: white;
+}
+body {
+  background-image: url('../images/Animation.gif');
+  background-color: #000000
+}
+</style>
+</head>
+<body>
+
+<p id="demo"></p>
+
+<script>
+// Set the date we're counting down to
+var countDownDate = new Date("Jan 30, 2027 00:00:00").getTime();
+
+// Update the count down every 1 second
+var x = setInterval(function() {
+
+  // Get today's date and time
+  var now = new Date().getTime();
+  // Find the distance between now and the count down date
+  var distance = countDownDate - now;
+    
+  // Time calculations for days, hours, minutes and seconds
+  var days = Math.floor(distance / (1000 * 60 * 60 * 24));
+  var hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+  var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+  var seconds = Math.floor((distance % (1000 * 60)) / 1000);
+    
+  // Output the result in an element with id="demo"
+  document.getElementById("demo").innerHTML = days + "d " + hours + "h "
+  + minutes + "m " + seconds + "s ";
+    
+  // If the count down is over, write some text 
+  if (distance < 0) {
+    clearInterval(x);
+    document.getElementById("demo").innerHTML = "SOMETHING AWAITS YOU.";
+    document.body.style.backgroundImage = "none";
+    document.body.style.backgroundColor = "#000000";
+  }
+  document.meta.og.title = "TIMER FOR AGW PLAYABLE: " + (now - countDownDate);
+}, 1000);
+</script>
+
+</body>
+</html>
